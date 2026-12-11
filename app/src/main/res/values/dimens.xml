@@ -1,0 +1,23 @@
+<resources>
+    <dimen name="page_padding">14dp</dimen>
+    <dimen name="card_padding">14dp</dimen>
+    <dimen name="card_radius">18dp</dimen>
+    <dimen name="button_radius">12dp</dimen>
+    <dimen name="pill_radius">24dp</dimen>
+    <dimen name="touch_target">48dp</dimen>
+    <dimen name="space">12dp</dimen>
+    <dimen name="space_small">8dp</dimen>
+    <dimen name="text_padding">4dp</dimen>
+    <dimen name="border">1dp</dimen>
+    <dimen name="progress_height">14dp</dimen>
+    <dimen name="progress_track">8dp</dimen>
+    <dimen name="nav_height">60dp</dimen>
+    <dimen name="icon_size">22dp</dimen>
+    <dimen name="type_nav">12sp</dimen>
+    <dimen name="type_small">14sp</dimen>
+    <dimen name="type_body">16sp</dimen>
+    <dimen name="type_action">18sp</dimen>
+    <dimen name="type_title">22sp</dimen>
+    <dimen name="type_total">24sp</dimen>
+    <dimen name="type_rate">58sp</dimen>
+</resources>
