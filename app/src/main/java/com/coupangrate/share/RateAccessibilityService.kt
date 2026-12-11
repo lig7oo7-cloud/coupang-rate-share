@@ -582,7 +582,8 @@ class RateAccessibilityService : AccessibilityService(),
                 LocationService.sync(this)
                 updateOverlay()
             }
-            Store.K_EVENTS, Store.K_LW_ACCEPTED, Store.K_LW_RATE, Store.K_COMPACT -> overlay.refresh()
+            Store.K_EVENTS, Store.K_PREV_A, Store.K_PREV_R, Store.K_BASE_A, Store.K_BASE_R,
+            Store.K_COMPACT -> overlay.refresh()
         }
     }
 
